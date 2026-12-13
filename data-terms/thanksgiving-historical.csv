@@ -1039,3 +1039,8 @@ date,collection,term_count,term_ratio,doc_count,doc_ratio,sample_size
 20261123,center,334,0.0668,334,0.0668,5000
 20261123,center-right,500,0.1,500,0.1,5000
 20261123,far-right,378,0.0756,375,0.075,5000
+20261130,far-left,0,0,0,0,0
+20261130,center-left,0,0,0,0,0
+20261130,center,0,0,0,0,0
+20261130,center-right,0,0,0,0,0
+20261130,far-right,0,0,0,0,0
